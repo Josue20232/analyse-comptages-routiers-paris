@@ -96,6 +96,16 @@ analyse-comptages-routiers-paris/
 
 &#x20;  jupyter notebook Analyse\_des\_comptages\_routiers.ipynb
 
+## 📈 Résultats clés
+
+\- Dataset de 8,5 Go traité par chunks — 0 crash mémoire
+
+\- Heures de pointe identifiées : 7h–9h et 17h–19h
+
+\- Différence trafic semaine/weekend : \~25–35%
+
+\- Carte interactive des tronçons permanents de Paris générée avec Folium
+
 
 
 \## 👤 Auteur
